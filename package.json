@@ -1,0 +1,27 @@
+{
+  "name": "inau-ticketing",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.460.0",
+    "xlsx": "^0.18.5",
+    "@zxing/browser": "^0.1.4"
+  },
+  "devDependencies": {
+    "vite": "^5.4.8",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.4.5",
+    "tailwindcss": "^3.4.13",
+    "postcss": "^8.4.49",
+    "autoprefixer": "^10.4.20",
+    "vite-plugin-mkcert": "^1.17.5"
+  }
+}
